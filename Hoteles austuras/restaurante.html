@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+    <html lang="es">
+    <head>
+      <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Restaurante | Hoteles Asturias Huánuco</title>
+      <meta name="description" content="Restaurante Asturias con cocina peruana, opciones regionales y precios en soles.">
+      <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="">
+
+<header id="site-header">
+  <nav class="container" aria-label="Navegación principal">
+    <a href="index.html" class="logo-link" aria-label="Hoteles Asturias - Inicio">
+      <img src="assets/logo-horizontal-light.svg" alt="Hoteles Asturias">
+    </a>
+    <ul class="nav-links"><li><a class="" href="index.html">Inicio</a></li><li><a class="" href="habitaciones.html">Habitaciones</a></li><li><a class="" href="servicios.html">Servicios</a></li><li><a class="active" href="restaurante.html">Restaurante</a></li><li><a class="" href="galeria.html">Galería</a></li><li><a class="" href="contacto.html">Contacto</a></li><li><a href="contacto.html#reserva" class="nav-cta">Reservar</a></li></ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu"><a class="" href="index.html">Inicio</a><a class="" href="habitaciones.html">Habitaciones</a><a class="" href="servicios.html">Servicios</a><a class="active" href="restaurante.html">Restaurante</a><a class="" href="galeria.html">Galería</a><a class="" href="contacto.html">Contacto</a><a href="contacto.html#reserva" class="nav-cta">Reservar</a></div>
+</header>
+
+      <main>
+<section class="page-hero"><div class="hero-media"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=82&w=1800&auto=format&fit=crop" alt="Restaurante Asturias"></div><div class="hero-overlay"></div><div class="container page-hero-inner"><div class="eyebrow">Cocina peruana y regional</div><h1>Restaurante Asturias</h1><p>Sabores cercanos, ingredientes seleccionados y un servicio cálido en un ambiente elegante.</p></div></section>
+<section class="light"><div class="container split"><div class="split-media"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=82&w=1200&auto=format&fit=crop" alt="Ambiente del restaurante" loading="lazy"></div><div class="split-copy"><div class="eyebrow">Nuestra propuesta</div><h2>Una experiencia gastronómica con identidad</h2><p>La carta combina platos peruanos, ingredientes andinos y opciones internacionales, pensadas para huéspedes y visitantes.</p><ul class="check-list"><li>Desayuno buffet: 7:00 a. m. a 10:30 a. m.</li><li>Almuerzo: 12:30 p. m. a 3:30 p. m.</li><li>Cena: 6:30 p. m. a 10:00 p. m.</li><li>Opciones vegetarianas y para niños</li></ul></div></div></section>
+<section class="tinted"><div class="container"><div class="section-head"><div class="eyebrow">Nuestra carta</div><h2>Sabores y precios en soles</h2><p>Una selección de sabores peruanos, propuestas regionales y opciones para cada momento del día.</p></div><div class="menu-grid">
+<div class="menu-card"><h3>Desayunos</h3><div class="menu-item"><div><strong>Desayuno Huanuqueño</strong><span>Pan artesanal, queso, café y fruta</span></div><b>S/ 28</b></div><div class="menu-item"><div><strong>Desayuno Americano</strong><span>Huevos, tostadas, fruta y bebida caliente</span></div><b>S/ 32</b></div><div class="menu-item"><div><strong>Buffet para visitantes</strong><span>Selección completa del día</span></div><b>S/ 42</b></div></div>
+<div class="menu-card"><h3>Platos principales</h3><div class="menu-item"><div><strong>Trucha andina</strong><span>Papas doradas y ensalada fresca</span></div><b>S/ 46</b></div><div class="menu-item"><div><strong>Locro de gallina</strong><span>Versión de la casa con guarnición</span></div><b>S/ 39</b></div><div class="menu-item"><div><strong>Lomo en salsa de café</strong><span>Puré rústico y vegetales</span></div><b>S/ 54</b></div></div>
+<div class="menu-card"><h3>Postres y bebidas</h3><div class="menu-item"><div><strong>Cheesecake de aguaymanto</strong><span>Salsa de frutos andinos</span></div><b>S/ 22</b></div><div class="menu-item"><div><strong>Infusión de muña</strong><span>Servicio individual</span></div><b>S/ 9</b></div><div class="menu-item"><div><strong>Limonada de hierbaluisa</strong><span>Jarra para compartir</span></div><b>S/ 18</b></div></div>
+</div></div></section>
+<section class="light"><div class="container reserva-grid restaurant-reserve"><div class="reserva-copy dark-copy"><div class="eyebrow">Reserva una mesa</div><h2>Disfruta el Restaurante Asturias</h2><p>Completa el formulario y nuestro equipo confirmará tu mesa por teléfono o correo electrónico.</p></div><form class="reserva-form" data-restaurant-form><div class="row"><div class="field"><label>Nombre completo</label><input type="text" required></div><div class="field"><label>Teléfono</label><input type="tel" required></div></div><div class="row"><div class="field"><label>Fecha</label><input type="date" name="fecha" required></div><div class="field"><label>Hora</label><input type="time" required></div><div class="field"><label>Personas</label><input type="number" min="1" max="16" value="2"></div></div><div class="field"><label>Mensaje</label><textarea rows="3" placeholder="Alergias, celebración u otra indicación"></textarea></div><button class="btn btn-gold btn-block">Solicitar mesa</button><p class="form-note" aria-live="polite"></p></form></div></section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-horizontal-light.svg" alt="Hoteles Asturias" class="footer-logo">
+        <p>Hospedaje moderno, elegante y confiable en Huánuco, con atención personalizada en cada momento de tu estadía.</p>
+      </div>
+      <div><h5>Explorar</h5><ul>
+        <li><a href="habitaciones.html">Habitaciones</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="restaurante.html">Restaurante</a></li><li><a href="galeria.html">Galería</a></li>
+      </ul></div>
+      <div><h5>Contacto</h5><ul>
+        <li>Jr. 28 de Julio 1128, Huánuco, Perú</li><li>+51 962 845 730</li><li>reservas@hotelesasturias.pe</li>
+      </ul></div>
+      <div><h5>Atención</h5><ul>
+        <li>Recepción las 24 horas</li><li>Reservas: 7:00 a. m. - 10:00 p. m.</li><li><a href="contacto.html">Escríbenos</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Hoteles Asturias. Todos los derechos reservados.</span><span>Tu descanso, nuestra inspiración.</span></div>
+  </div>
+</footer>
+
+      <script src="script.js"></script>
+    </body></html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+    <html lang="es">
+    <head>
+      <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Inicio | Hoteles Asturias Huánuco</title>
+      <meta name="description" content="Hotel moderno y elegante en Huánuco, Perú, con habitaciones, restaurante y atención personalizada.">
+      <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="home">
+
+<header id="site-header">
+  <nav class="container" aria-label="Navegación principal">
+    <a href="index.html" class="logo-link" aria-label="Hoteles Asturias - Inicio">
+      <img src="assets/logo-horizontal-light.svg" alt="Hoteles Asturias">
+    </a>
+    <ul class="nav-links"><li><a class="active" href="index.html">Inicio</a></li><li><a class="" href="habitaciones.html">Habitaciones</a></li><li><a class="" href="servicios.html">Servicios</a></li><li><a class="" href="restaurante.html">Restaurante</a></li><li><a class="" href="galeria.html">Galería</a></li><li><a class="" href="contacto.html">Contacto</a></li><li><a href="contacto.html#reserva" class="nav-cta">Reservar</a></li></ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu"><a class="active" href="index.html">Inicio</a><a class="" href="habitaciones.html">Habitaciones</a><a class="" href="servicios.html">Servicios</a><a class="" href="restaurante.html">Restaurante</a><a class="" href="galeria.html">Galería</a><a class="" href="contacto.html">Contacto</a><a href="contacto.html#reserva" class="nav-cta">Reservar</a></div>
+</header>
+
+      <main>
+<section class="hero home-hero" id="top"><div class="hero-media"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=82&w=1800&auto=format&fit=crop" alt="Habitación elegante de Hoteles Asturias"></div><div class="hero-overlay"></div><div class="container hero-inner"><div class="eyebrow">Huánuco, Perú</div><h1>Tu descanso, <em>nuestra inspiración</em></h1><p class="hero-sub">Una experiencia de hospedaje moderna, segura y acogedora cerca del centro de Huánuco, con atención personalizada y servicios pensados para turistas, familias y viajeros de negocios.</p><div class="hero-actions"><a class="btn btn-gold" href="habitaciones.html">Ver habitaciones</a><a class="btn btn-light" href="galeria.html">Conocer el hotel</a></div></div>
+<form class="booking-bar" data-booking-form>
+  <div class="field"><label>Entrada</label><input type="date" name="entrada" required></div>
+  <div class="field"><label>Salida</label><input type="date" name="salida" required></div>
+  <div class="field"><label>Huéspedes</label><select name="huespedes"><option value="1">1 huésped</option><option value="2" selected>2 huéspedes</option><option value="3">3 huéspedes</option><option value="4">4 huéspedes</option><option value="5">5 huéspedes</option></select></div>
+  <div class="field"><label>Habitación</label><select name="habitacion"><option value="Clásica">Clásica</option><option value="Superior" selected>Superior</option><option value="Familiar">Familiar</option><option value="Suite Ejecutiva">Suite Ejecutiva</option></select></div>
+  <button type="submit" class="btn btn-gold">Buscar disponibilidad</button>
+</form>
+</section>
+<section class="strip"><div class="container strip-grid"><div><strong>4.8 / 5</strong><span>Experiencia valorada</span></div><div><strong>48</strong><span>Habitaciones y suites</span></div><div><strong>8 min</strong><span>Del centro de Huánuco</span></div><div><strong>24 h</strong><span>Recepción y atención</span></div></div></section>
+<section class="light"><div class="container"><div class="section-head"><div class="eyebrow">Alojamiento</div><h2>Espacios para descansar de verdad</h2><p>Diseño limpio, detalles elegantes y una atención cercana para que cada estadía se sienta cómoda desde el primer momento.</p></div>
+<div class="rooms-grid">
+  <article class="room-card"><div class="room-img"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=82&w=1000&auto=format&fit=crop" alt="Habitación Clásica" loading="lazy"></div><div class="room-body"><h3>Habitación Clásica</h3><p>22 m² · Cama doble o dos individuales · Vista urbana</p><ul class="room-feats"><li>WiFi de alta velocidad</li><li>Smart TV y escritorio</li><li>Baño privado con amenities</li></ul><div class="room-foot"><div class="price"><span>desde</span>S/ 189 <small>/ noche</small></div><a href="contacto.html?habitacion=Clásica#reserva" class="btn btn-outline">Reservar</a></div></div></article>
+  <article class="room-card featured"><div class="ribbon">Más elegida</div><div class="room-img"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=82&w=1000&auto=format&fit=crop" alt="Habitación Superior" loading="lazy"></div><div class="room-body"><h3>Habitación Superior</h3><p>28 m² · Cama king size · Zona de descanso</p><ul class="room-feats"><li>Minibar y cafetera</li><li>Bata y zapatillas</li><li>Desayuno americano incluido</li></ul><div class="room-foot"><div class="price"><span>desde</span>S/ 259 <small>/ noche</small></div><a href="contacto.html?habitacion=Superior#reserva" class="btn btn-gold">Reservar</a></div></div></article>
+  <article class="room-card"><div class="room-img"><img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?q=82&w=1000&auto=format&fit=crop" alt="Suite Ejecutiva" loading="lazy"></div><div class="room-body"><h3>Suite Ejecutiva</h3><p>42 m² · Sala independiente · Cama king size</p><ul class="room-feats"><li>Espacio de trabajo ejecutivo</li><li>Desayuno y bienvenida incluidos</li><li>Check-out flexible sujeto a disponibilidad</li></ul><div class="room-foot"><div class="price"><span>desde</span>S/ 419 <small>/ noche</small></div><a href="contacto.html?habitacion=Suite%20Ejecutiva#reserva" class="btn btn-outline">Reservar</a></div></div></article>
+</div>
+<div class="section-action"><a class="btn btn-outline" href="habitaciones.html">Ver todas las habitaciones</a></div></div></section>
+<section class="tinted"><div class="container"><div class="section-head"><div class="eyebrow">En cada estadía</div><h2>Servicios para una experiencia completa</h2><p>Hospitalidad, confianza y comodidad reunidas en un solo lugar.</p></div>
+<div class="services-grid">
+  <div class="service-item"><div class="icon">⌂</div><h3>Habitaciones</h3><p>Ambientes cómodos, limpios y preparados para tu descanso.</p></div>
+  <div class="service-item"><div class="icon">⌁</div><h3>WiFi gratuito</h3><p>Conexión estable en habitaciones y zonas comunes.</p></div>
+  <div class="service-item"><div class="icon">♨</div><h3>Restaurante</h3><p>Desayunos, platos peruanos y propuestas de temporada.</p></div>
+  <div class="service-item"><div class="icon">P</div><h3>Estacionamiento</h3><p>Espacio privado sujeto a disponibilidad.</p></div>
+  <div class="service-item"><div class="icon">24</div><h3>Recepción 24 h</h3><p>Atención continua para ingresos, salidas y asistencia.</p></div>
+  <div class="service-item"><div class="icon">✦</div><h3>Room service</h3><p>Servicio a la habitación en horarios seleccionados.</p></div>
+  <div class="service-item"><div class="icon">▣</div><h3>Salón de reuniones</h3><p>Espacios equipados para reuniones y presentaciones.</p></div>
+  <div class="service-item"><div class="icon">↔</div><h3>Traslados</h3><p>Coordinación de movilidad dentro de Huánuco.</p></div>
+</div>
+<div class="section-action"><a class="btn btn-outline" href="servicios.html">Explorar servicios</a></div></div></section>
+<section class="light"><div class="container split"><div class="split-media"><img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=82&w=1200&auto=format&fit=crop" alt="Restaurante de Hoteles Asturias" loading="lazy"></div><div class="split-copy"><div class="eyebrow">Gastronomía</div><h2>Sabores del Perú con identidad local</h2><p>Disfruta desayunos completos, platos peruanos y opciones inspiradas en productos de la región, servidos en un ambiente cálido y elegante.</p><ul class="check-list"><li>Desayuno buffet todos los días</li><li>Opciones vegetarianas y para niños</li><li>Carta completa con precios en soles</li><li>Atención para huéspedes y visitantes</li></ul><a class="btn btn-outline" href="restaurante.html">Conocer el restaurante</a></div></div></section>
+<section class="cta-band"><div class="container"><div><div class="eyebrow">Reserva directa</div><h2>Comienza a planificar tu estadía en Huánuco</h2><p>Consulta disponibilidad y recibe atención personalizada.</p></div><a class="btn btn-gold" href="contacto.html#reserva">Solicitar reserva</a></div></section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-horizontal-light.svg" alt="Hoteles Asturias" class="footer-logo">
+        <p>Hospedaje moderno, elegante y confiable en Huánuco, con atención personalizada en cada momento de tu estadía.</p>
+      </div>
+      <div><h5>Explorar</h5><ul>
+        <li><a href="habitaciones.html">Habitaciones</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="restaurante.html">Restaurante</a></li><li><a href="galeria.html">Galería</a></li>
+      </ul></div>
+      <div><h5>Contacto</h5><ul>
+        <li>Jr. 28 de Julio 1128, Huánuco, Perú</li><li>+51 962 845 730</li><li>reservas@hotelesasturias.pe</li>
+      </ul></div>
+      <div><h5>Atención</h5><ul>
+        <li>Recepción las 24 horas</li><li>Reservas: 7:00 a. m. - 10:00 p. m.</li><li><a href="contacto.html">Escríbenos</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Hoteles Asturias. Todos los derechos reservados.</span><span>Tu descanso, nuestra inspiración.</span></div>
+  </div>
+</footer>
+
+      <script src="script.js"></script>
+    </body></html>
